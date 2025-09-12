@@ -1,0 +1,10 @@
+﻿@{
+    ViewData["Title"] = "Payment Success";
+}
+
+<section id="payment-success" style="text-align:center; padding:50px;">
+    <h1>@ViewBag.Message</h1>
+    <p>Your order has been successfully processed.</p>
+    <a asp-controller="Cart" asp-action="Index" class="btn btn-primary mt-3">Back to Cart</a>
+    <a asp-controller="Shop" asp-action="Index" class="btn btn-success mt-3">Continue Shopping</a>
+</section>
