@@ -18,18 +18,18 @@ namespace FinalProjectApp.Services
 
 		}
 
-		public async Task EditAsync(BestWorkerEditVM request)
-		{
-			var dbBestWorker = await _context.BestWorkers.FirstOrDefaultAsync(m => m.Id == request.Id);
+        public async Task EditAsync(int id, BestWorkerEditVM request)
+        {
+            var dbBestWorker = await _context.BestWorkers.FirstOrDefaultAsync(m => m.Id == id);
+            if (dbBestWorker == null) return; // tapılmadısa heç nə etmirik (və ya exception ata bilərik)
 
-			_mapper.Map(request, dbBestWorker);
+            _mapper.Map(request, dbBestWorker);
 
-			_context.BestWorkers.Update(dbBestWorker);
+            await _context.SaveChangesAsync();
+        }
 
-			await _context.SaveChangesAsync();
-		}
 
-		public async Task<BestWorkerVM> GetByIdAsync(int id)
+        public async Task<BestWorkerVM> GetByIdAsync(int id)
 		{
 			var data = await _context.BestWorkers.FirstOrDefaultAsync(m => m.Id == id);
 			return _mapper.Map<BestWorkerVM>(data);

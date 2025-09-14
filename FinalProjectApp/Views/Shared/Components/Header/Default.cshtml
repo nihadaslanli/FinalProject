@@ -23,7 +23,7 @@
 				</div>
 				<div class="col-lg-5">
 					<div class="header-right">
-						@if (Model.UserFullName is not null) @*User.Identity.IsAuthenticated*@
+						@if (Model.UserFullName is not null) @* User.Identity.IsAuthenticated *@
 						{
 							<a href="#">@Model.UserFullName</a>
 							<form asp-controller="Account" asp-action="Logout" asp-route-userId="@Model.UserId" style="display: inline;">

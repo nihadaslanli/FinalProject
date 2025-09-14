@@ -6,6 +6,7 @@ namespace FinalProjectApp.Services.Interfaces
 	{
 		Task<BestWorkerVM> GetDataAsync();
 		Task<BestWorkerVM> GetByIdAsync(int id);
-		Task EditAsync(BestWorkerEditVM request);
-	}
+        Task EditAsync(int id, BestWorkerEditVM model);
+
+    }
 }

@@ -256,6 +256,7 @@ wwwroot\admin\images\screenshots\horizontal-dark.jpg
 wwwroot\admin\images\screenshots\horizontal-light.jpg
 wwwroot\admin\images\screenshots\vertical-dark.jpg
 wwwroot\admin\images\screenshots\vertical-light.jpg
+wwwroot\admin\images\settings\Shop.jpg
 wwwroot\admin\images\sprites\blue.png
 wwwroot\admin\images\sprites\dark.png
 wwwroot\admin\images\sprites\flag.png
@@ -901,91 +902,56 @@ wwwroot\assets\css\shop.scss
 wwwroot\assets\css\wishlist.css
 wwwroot\assets\css\wishlist.css.map
 wwwroot\assets\css\wishlist.scss
-wwwroot\assets\img\16165b12-a681-486a-8cdd-88c74f86a0af-featured.jpg
-wwwroot\assets\img\76bc5c15-1c2e-495b-99a7-1d64e2e1a2ff-swiss.jpg
-wwwroot\assets\img\7d2a5ac4-478c-4241-807a-c33e79ab9e67-cbn2013fc6483-1.thumb916x744.png.jpg
-wwwroot\assets\img\86ded67f-d685-4c90-810e-1cb010af231a-service.jpg
-wwwroot\assets\img\a90459cd-1310-4e37-9fdd-bc7657519ba1-caz101kba0842-1.thumb916x744.png.jpg
 wwwroot\assets\img\about\1be7796b-0f99-4d95-b3a5-6cf49fa5f03b-4.png
 wwwroot\assets\img\about\21bed2e5-6d5d-47de-9ca9-e053be05d31b-1.png
+wwwroot\assets\img\about\3b8be9d6-8ca6-4e30-b1d7-284732c88c2e-6007b2dd-6d1e-40e3-bda6-730575d23fb9-team1.webp
 wwwroot\assets\img\about\3f8d29d9-9fbb-489d-a186-26c6270813ae-2.png
+wwwroot\assets\img\about\5ba7a8c1-d433-4beb-a411-6fccd333202f-05b2b31d-6892-477e-a710-45a89ac03ec2-team3.webp
+wwwroot\assets\img\about\7755480e-7688-46c7-9681-d21a4a628466-Handsome Entrepreneur in a Café _ Modern Work Aesthetic.jpg
 wwwroot\assets\img\about\c16a7068-2a03-423d-8c71-caf942cb2711-team3.jpg
 wwwroot\assets\img\about\c46a024c-3f37-43df-9462-2f5c2c6ed4c0-c16a7068-2a03-423d-8c71-caf942cb2711-team3.jpg
 wwwroot\assets\img\about\team1.jpg
 wwwroot\assets\img\about\team2.jpg
-wwwroot\assets\img\blog\151c9938-4d88-48b9-8dd6-32f40f52ddc3-Watches2_1200x675.webp
-wwwroot\assets\img\blog\blog1.jpg
-wwwroot\assets\img\blog\blog2.jpg
-wwwroot\assets\img\blog\blog3.jpg
-wwwroot\assets\img\blog\blogdt.jpg
-wwwroot\assets\img\blog\d253734e-672f-4d85-90b9-b29979899796-bloooog.webp
-wwwroot\assets\img\blog\e8ef983e-d105-460e-9ad2-12f8fc008f1f-Best-Smartwatches-0-Hero.jpg
-wwwroot\assets\img\blog\f9dfe82c-58ec-4124-a3d2-48404b873a51-Screenshot 2025-04-27 212739.png
-wwwroot\assets\img\blog\video.jpg
-wwwroot\assets\img\bloglates1.jpg
-wwwroot\assets\img\bloglates2.jpg
-wwwroot\assets\img\category\8d5b3c89-50fc-4e4a-ad1f-a3f41cbbae09-sport category.jpg
-wwwroot\assets\img\category\acb419fb-1481-40dd-ae73-8f7ea4239f46-stripe.png
-wwwroot\assets\img\category\aff.jpg
-wwwroot\assets\img\category\cc2b93de-9873-40e9-a37a-26c62a5fbccb-classic category.jpg
-wwwroot\assets\img\category\e709a746-6ee8-4452-9f8a-86df4ac6ab3d-smart category.jpg
-wwwroot\assets\img\category\gold.jpg
-wwwroot\assets\img\category\limited.jpg
-wwwroot\assets\img\category\mechanical.jpg
-wwwroot\assets\img\category\swiss.jpg
+wwwroot\assets\img\blog\2bc261fb-ad4e-4be8-847e-c41a7f406c91-blog3.jpg
+wwwroot\assets\img\blog\700de85a-e084-4079-a65a-0f3610b90025-blog2.jpg
+wwwroot\assets\img\category\05656d14-88a1-4a42-aaa5-11c72884dd6b-diorsavuage.png
+wwwroot\assets\img\category\b2aae2b5-3e4a-456d-a36b-217042ee82bd-ralph-lauren-fragrance-romance-eau-de-parfum-description-tab-new.webp
+wwwroot\assets\img\category\cac66857-148f-4ce5-863a-1d76a9e0c3c1-unisex.jpg
+wwwroot\assets\img\ce881388-08d9-4f1f-97da-3b276b976a0f-about.jpg
 wwwroot\assets\img\essence\01a79a0a-337a-4df3-9500-8e7a3642b5c1-download.png
-wwwroot\assets\img\essence\1235c731-4753-4f2b-8365-b66a899d3608-stripe.png
-wwwroot\assets\img\essence\4d78ef35-4e36-4197-8257-5bc1c397355e-cbn2a1ffc6492-1.thumb916x744.png.jpg
-wwwroot\assets\img\essence\5e767faf-4e45-46f6-a0ef-c5358afef317-sasas.jpg
-wwwroot\assets\img\essence\83370ee1-f628-41d3-9e1f-4f8c2c3f2e9a-aboutus.jpg
-wwwroot\assets\img\essence\9a7c21c9-5596-42bc-baad-3fa54988f609-cbn2013fc6483-1.thumb916x744.png.jpg
-wwwroot\assets\img\essence\e5b4df12-2ba3-41dc-898c-12c748840288-aboutus.jpg
+wwwroot\assets\img\essence\0c0c39e3-e30c-4cb1-836b-43ceae606a09-ER1173710784.jpeg
+wwwroot\assets\img\essence\1c7b1ab3-a725-467c-a958-273cc2e0079c-ER1173710846.jpeg
+wwwroot\assets\img\essence\4f7a0fcd-6343-4372-8e9f-c00722566cff-ER1173710784.jpeg
+wwwroot\assets\img\essence\796baa0b-903b-4ece-abcf-01dd766610ac-ER1173710784.jpeg
 wwwroot\assets\img\evade.jpg
 wwwroot\assets\img\icon.png
-wwwroot\assets\img\product\0aeeb0e4-fdbc-492a-a3dc-fd47cd8753d9-download.png
-wwwroot\assets\img\product\1c57d164-f1d3-47ab-b880-c070b459ece6-classic-1_upscayl_3x_realesrgan-x4plus.png
-wwwroot\assets\img\product\2880f427-7a33-4629-bfd0-06a6154a115a-sport-3_upscayl_3x_realesrgan-x4plus.png
 wwwroot\assets\img\product\32e17b3b-0463-4ca9-b418-32d805c39d0a - team3.jpg
-wwwroot\assets\img\product\3aec7f5d-7812-423c-8348-8834d538ec84 - w4.png
-wwwroot\assets\img\product\6de84da6-b241-4954-91ca-00a0497e155c - cbn2a1ffc6492-1.thumb916x744.png.jpg
-wwwroot\assets\img\product\73887da4-23ee-4461-8a25-0aad603d0695-sport-1_upscayl_3x_realesrgan-x4plus.png
-wwwroot\assets\img\product\73c701c0-e429-4e1a-af32-878eea874c50-smart-3_upscayl_3x_realesrgan-x4plus.png
-wwwroot\assets\img\product\8f168f5f-2eab-44f1-bcd6-a633d26f9acb-Screenshot 2025-06-27 112625.png
-wwwroot\assets\img\product\e5416530-4b47-4b40-a873-948b4c9f2dca-classic-3_upscayl_3x_realesrgan-x4plus.png
-wwwroot\assets\img\product\e89bc308-c9af-4b00-b0c2-4442947781b2-smart-1_upscayl_3x_realesrgan-x4plus.png
-wwwroot\assets\img\product\e8ae41ad-3cba-4ad4-97bc-c0317d595554-espoir1.jpg
-wwwroot\assets\img\product\elegant.jpg
-wwwroot\assets\img\product\espoir1.jpg
-wwwroot\assets\img\product\f6224dc7-072c-4e71-bcb3-a3a5940af40b - classic-2_upscayl_3x_realesrgan-x4plus.png
-wwwroot\assets\img\product\fast1.jpg
-wwwroot\assets\img\product\fogg1.jpg
-wwwroot\assets\img\product\fossil1.jpg
-wwwroot\assets\img\product\giani1.jpg
-wwwroot\assets\img\product\lawson1.jpg
-wwwroot\assets\img\product\leather1.jpg
-wwwroot\assets\img\product\rep1.jpg
-wwwroot\assets\img\product\skmei1.jpg
-wwwroot\assets\img\settings\aboutbanner.jpg
-wwwroot\assets\img\settings\blogbanner.jpg
-wwwroot\assets\img\settings\blogdetailbanner.jpg
-wwwroot\assets\img\settings\cartbanner.jpg
-wwwroot\assets\img\settings\categorybanner.jpg
-wwwroot\assets\img\settings\contactbanner.jpg
-wwwroot\assets\img\settings\forgotbanner.jpg
-wwwroot\assets\img\settings\loginbanner.jpg
-wwwroot\assets\img\settings\logo.png
-wwwroot\assets\img\settings\productdetailbanner.jpg
-wwwroot\assets\img\settings\registerbanner.jpg
-wwwroot\assets\img\settings\shopbanner.jpg
-wwwroot\assets\img\settings\wishlistbanner.jpg
-wwwroot\assets\img\slider\44b0b601-a528-4dd7-b783-c3bfaa800020-smart-4_upscayl_3x_realesrgan-x4plus.png
-wwwroot\assets\img\slider\c83685f3-695d-466d-85fb-be26839b5f18-w1.png
-wwwroot\assets\img\slider\ca09fa70-e0e5-40eb-a1fd-345256737cae-w6.png
-wwwroot\assets\img\slider\dbfdae00-7250-4282-ac52-8956ae52ab85-download.jpg
-wwwroot\assets\img\slider\e7ec793e-69b5-420d-b04c-41a58ed31962-download.png
-wwwroot\assets\img\team\05b2b31d-6892-477e-a710-45a89ac03ec2-team3.webp
-wwwroot\assets\img\team\6007b2dd-6d1e-40e3-bda6-730575d23fb9-team1.webp
-wwwroot\assets\img\team\f074ae32-4c9f-48ca-b901-359eccc72a84-team2.webp
+wwwroot\assets\img\product\4c9d292f-547d-4df3-bd93-216d23bd41d3 - ER1173710819.jpeg
+wwwroot\assets\img\product\5cf44d35-6199-424d-a719-bc6a3b03577b-ER1173710883.jpeg
+wwwroot\assets\img\product\5d08fa6d-467a-437c-8977-b3221115ae53-ER1173710850.jpeg
+wwwroot\assets\img\product\760e8bea-49b3-4aab-930e-8e460b055657 - ER1173710781.jpeg
+wwwroot\assets\img\product\8bdf59af-9a5d-4d4b-a54b-c206a5014dab-ER1173710868.jpeg
+wwwroot\assets\img\product\96d4a85d-686e-42b5-aef4-c4c13e6fc599-ER1173710854.jpeg
+wwwroot\assets\img\product\993a81ac-9ae0-45b5-8606-27d829e6291b-ER1173710849.jpeg
+wwwroot\assets\img\product\9df2c22f-cb2d-4e4f-8d33-615796497b83-ER1173710902.jpeg
+wwwroot\assets\img\product\a682a5bf-61cc-4075-be10-3a1a890a597c-ER1173710788.jpeg
+wwwroot\assets\img\product\af1c1cdd-2afb-4c28-b62c-62f5872c6cb5-ER1173710880.jpeg
+wwwroot\assets\img\product\f106732c-1bb4-4fc3-8e93-b127f7821703-ER1173710879.jpeg
+wwwroot\assets\img\product\f4bad246-7b66-4c9b-892b-1ddf996bb435-ER1173710876.jpeg
+wwwroot\assets\img\product\fe904a5a-e286-493a-a5e2-8b8bb1915bc9-ER1173710898.jpeg
+wwwroot\assets\img\settings\4cb2dc8b-c5ab-4959-8388-e7d93ea38749-1blog.jpg
+wwwroot\assets\img\settings\63205418-9fbc-4fc5-9cf9-0ff4bc39fbfa-About.webp
+wwwroot\assets\img\settings\71a12c03-819b-418c-ab32-ef0fd283f6ab-Sebet.webp
+wwwroot\assets\img\settings\77388102-a05d-4399-8053-5ea9f1170ba9-Wishlist.jpg
+wwwroot\assets\img\settings\869e337c-0a55-4e90-9d65-fa530f19df98-saas1.jpg
+wwwroot\assets\img\settings\92456ddb-61cf-465e-9212-2329cc9b16ba-Wishlist.jpg
+wwwroot\assets\img\settings\Contact.jpg
+wwwroot\assets\img\settings\f12acb86-36d9-47cc-adbe-e3f03970981b-catban1.webp
+wwwroot\assets\img\settings\Shop.jpg
+wwwroot\assets\img\slider\8adfc9e4-fc38-4ce3-8c16-18343cf2bd50-Slider1.jpg
+wwwroot\assets\img\slider\c7a95b11-6193-42e7-b6db-a21cb5f4007a-Slideee.jpg
+wwwroot\assets\img\slider\cb538f9a-fff9-4482-b609-9028d1251b21-Slider3.jpg
+wwwroot\assets\img\slider\Slider3.jpg
 wwwroot\assets\js\about.js
 wwwroot\assets\js\blog.js
 wwwroot\assets\js\blogdetail.js

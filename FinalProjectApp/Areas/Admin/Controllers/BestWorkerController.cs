@@ -5,64 +5,63 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace FinalProjectApp.Areas.Admin.Controllers
 {
-	public class BestWorkerController : MainController
-	{
-		private readonly IBestWorkerService _bestWorkerService;
-		private readonly IMapper _mapper;
-		public BestWorkerController(IBestWorkerService bestWorkerService, IMapper mapper)
-		{
-			_bestWorkerService = bestWorkerService;
-			_mapper = mapper;
-		}
-		public async Task<IActionResult> Index()
-		{
-			return View(await _bestWorkerService.GetDataAsync());
-		}
+    [Area("Admin")]
+    public class BestWorkerController : MainController
+    {
+        private readonly IBestWorkerService _bestWorkerService;
+        private readonly IMapper _mapper;
 
-		public async Task<IActionResult> Detail(int? id)
-		{
-			if (id is null) return RedirectToAction("Index", "Error");
+        public BestWorkerController(IBestWorkerService bestWorkerService, IMapper mapper)
+        {
+            _bestWorkerService = bestWorkerService;
+            _mapper = mapper;
+        }
 
-			BestWorkerVM bestWorker = await _bestWorkerService.GetByIdAsync((int)id);
+        public async Task<IActionResult> Index()
+        {
+            var workers = await _bestWorkerService.GetDataAsync();
+            return View(workers);
+        }
 
-			if (bestWorker is null) return RedirectToAction("Index", "Error");
+        public async Task<IActionResult> Detail(int? id)
+        {
+            if (id is null) return RedirectToAction("Index", "Error");
 
-			return View(bestWorker);
-		}
+            var bestWorker = await _bestWorkerService.GetByIdAsync((int)id);
+            if (bestWorker is null) return RedirectToAction("Index", "Error");
 
-		[HttpGet]
-		public async Task<IActionResult> Edit(int? id)
-		{
-			if (id is null) return RedirectToAction("Index", "Error");
+            return View(bestWorker);
+        }
 
-			BestWorkerVM bestWorker = await _bestWorkerService.GetByIdAsync((int)id);
+        [HttpGet]
+        public async Task<IActionResult> Edit(int? id)
+        {
+            if (id is null) return RedirectToAction("Index", "Error");
 
-			if (bestWorker is null) return RedirectToAction("Index", "Error");
+            var bestWorker = await _bestWorkerService.GetByIdAsync((int)id);
+            if (bestWorker is null) return RedirectToAction("Index", "Error");
 
-			BestWorkerEditVM bestWorkerEditVM = _mapper.Map<BestWorkerEditVM>(bestWorker);
+            var bestWorkerEditVM = _mapper.Map<BestWorkerEditVM>(bestWorker);
+            return View(bestWorkerEditVM);
+        }
 
-			return View(bestWorkerEditVM);
-		}
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int? id, BestWorkerEditVM request)
+        {
+            if (id is null) return RedirectToAction("Index", "Error");
 
-		[HttpPost]
-		[ValidateAntiForgeryToken]
-		public async Task<IActionResult> Edit(int? id, BestWorkerEditVM request)
-		{
-			if (id is null) return RedirectToAction("Index", "Error");
+            var dbBestWorker = await _bestWorkerService.GetByIdAsync((int)id);
+            if (dbBestWorker is null) return RedirectToAction("Index", "Error");
 
-			BestWorkerVM dbBestWorker = await _bestWorkerService.GetByIdAsync((int)id);
+            if (!ModelState.IsValid)
+            {
+                return View(request);
+            }
 
-			if (dbBestWorker is null) return RedirectToAction("Index", "Error");
+            await _bestWorkerService.EditAsync((int)id, request);
 
-			if (!ModelState.IsValid)
-			{
-				return View(request);
-			}
-
-
-			await _bestWorkerService.EditAsync(request);
-
-			return RedirectToAction(nameof(Index));
-		}
-	}
+            return RedirectToAction(nameof(Index));
+        }
+    }
 }

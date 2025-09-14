@@ -1,5 +1,4 @@
-﻿
-@model HomeVM
+﻿@model HomeVM
 @{
     ViewData["Title"] = "Index";
 }
@@ -10,53 +9,50 @@
     <!-- Slider -->
     <section id="slider">
         <div class="container">
-            <div class="slider">
-                <div id="carouselExampleDark" class="carousel carousel-dark slide">
-                    <div class="carousel-indicators">
-
-                        @for (int i = 0; i < Model.Sliders.Count; i++)
-                        {
-                            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="@i"
-                                    class="active" aria-label="Slide @(i+1)"></button>
-                        }
-
-                    </div>
-                    <div class="carousel-inner">
-                        @foreach (var item in Model.Sliders)
-                        {
-
-                            <div class="carousel-item @(item.IsMain ? "active" : "") slider-image" data-bs-interval="10000">
-
-                                <div class="image">
-                                    <img src="@Url.Content("~/assets/img/slider/" + item.Image)" class="d-block w-100 firefly" alt="...">
-
-
-                                </div>
-                                <div class="text">
-                                    <h1>@item.Title</h1>
-
-                                </div>
-                            </div>
-                        }
-
-
-                    </div>
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark"
-                            data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark"
-                            data-bs-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+            <div id="carouselExample" class="carousel slide carousel-dark" data-bs-ride="carousel">
+                <!-- Indicators -->
+                <div class="carousel-indicators">
+                    @for (int i = 0; i < Model.Sliders.Count; i++)
+                    {
+                        <button type="button"
+                                data-bs-target="#carouselExample"
+                                data-bs-slide-to="@i"
+                                class="@(i == 0 ? "active" : "")"
+                                aria-current="@(i == 0 ? "true" : "false")"
+                                aria-label="Slide @(i + 1)">
+                        </button>
+                    }
                 </div>
+
+                <!-- Slides -->
+                <div class="carousel-inner">
+                    @for (int i = 0; i < Model.Sliders.Count; i++)
+                    {
+                        var item = Model.Sliders[i];
+                        <div class="carousel-item @(i == 0 ? "active" : "")">
+                            <img src="@Url.Content("~/assets/img/slider/" + item.Image)" class="d-block w-100" alt="@item.Title">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>@item.Title</h5>
+                           
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
             </div>
         </div>
-
-
     </section>
+
 
     <!-- Lawson Collection -->
 
@@ -77,7 +73,7 @@
         <div class="container">
             <div class="product-all">
                 <div class="row">
-                    @foreach (var product in Model.Products.Take(6))
+                    @foreach (var product in Model.Products.Take(3))
                     {
                         <div class="col-lg-4 col-md-6 col-sm-12">
                             <div class="product" data-id="@product.Id">

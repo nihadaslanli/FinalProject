@@ -1,98 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\",
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\team\\teameditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\team\\teameditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\finalapp\\finalprojectapp\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\slider\\slidereditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\slider\\slidereditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\setting\\settingeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\setting\\settingeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\product\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\product\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\product\\producteditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\product\\producteditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\blog\\blogcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\blog\\blogcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\blog\\blogeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\blog\\blogeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\category\\categoryeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\category\\categoryeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\collection\\collectioneditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\collection\\collectioneditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\essence\\essencecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\essence\\essencecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\essence\\essenceeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\essence\\essenceeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\layout\\headervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\layout\\headervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\layout\\footervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\layout\\footervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\parmufer\\parfumervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\parmufer\\parfumervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\parmufer\\parfumereditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\parmufer\\parfumereditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\bestworker\\bestworkereditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\bestworker\\bestworkereditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\about\\aboutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\about\\aboutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\shop\\basketvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\shop\\basketvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\viewmodels\\shop\\basketdetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\viewmodels\\shop\\basketdetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\areas\\admin\\controllers\\slidercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\areas\\admin\\views\\slider\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\areas\\admin\\views\\slider\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\testapp-master\\finalprojectapp\\areas\\admin\\controllers\\bestworkercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\areas\\admin\\controllers\\bestworkercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|c:\\users\\windows 11\\desktop\\finalapp\\finalprojectapp\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF14479E-BEF0-4367-A100-AFC3DEF7BAEF}|FinalProjectApp\\FinalProjectApp.csproj|solutionrelative:finalprojectapp\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -102,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -110,301 +26,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TeamEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Team\\TeamEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Team\\TeamEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Team\\TeamEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Team\\TeamEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:05:18.787Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ProductVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Product\\ProductVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Product\\ProductVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Product\\ProductVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Product\\ProductVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:55.853Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "BlogCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Blog\\BlogCreateVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Blog\\BlogCreateVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Blog\\BlogCreateVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Blog\\BlogCreateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:34.843Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BlogEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Blog\\BlogEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Blog\\BlogEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Blog\\BlogEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Blog\\BlogEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:28.859Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CategoryEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Category\\CategoryEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Category\\CategoryEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Category\\CategoryEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Category\\CategoryEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:23.466Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CollectionEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Collection\\CollectionEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Collection\\CollectionEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Collection\\CollectionEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Collection\\CollectionEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:16.84Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SettingEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Setting\\SettingEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Setting\\SettingEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Setting\\SettingEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Setting\\SettingEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:03:54.856Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "SliderEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Slider\\SliderEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Slider\\SliderEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Slider\\SliderEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Slider\\SliderEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:01:24.539Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "EssenceCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Essence\\EssenceCreateVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Essence\\EssenceCreateVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Essence\\EssenceCreateVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Essence\\EssenceCreateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:11.411Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Product\\ProductEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Product\\ProductEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Product\\ProductEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Product\\ProductEditVM.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:03:42.509Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "EssenceEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Essence\\EssenceEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Essence\\EssenceEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Essence\\EssenceEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Essence\\EssenceEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:04.29Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "HeaderVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Layout\\HeaderVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Layout\\HeaderVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Layout\\HeaderVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Layout\\HeaderVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:04:00.322Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "FooterVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Layout\\FooterVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Layout\\FooterVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Layout\\FooterVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Layout\\FooterVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:03:59.385Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "ParfumerVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Parmufer\\ParfumerVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Parmufer\\ParfumerVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Parmufer\\ParfumerVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Parmufer\\ParfumerVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:03:38.33Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "ParfumerEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Parmufer\\ParfumerEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Parmufer\\ParfumerEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Parmufer\\ParfumerEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Parmufer\\ParfumerEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:03:22.609Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "BestWorkerEditVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\BestWorker\\BestWorkerEditVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\BestWorker\\BestWorkerEditVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\BestWorker\\BestWorkerEditVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\BestWorker\\BestWorkerEditVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:03:05.547Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AboutVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\About\\AboutVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\About\\AboutVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\About\\AboutVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\About\\AboutVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:03:00.829Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "BasketVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Shop\\BasketVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Shop\\BasketVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Shop\\BasketVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Shop\\BasketVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:02:55.567Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "BasketDetailVM.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Shop\\BasketDetailVM.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\ViewModels\\Shop\\BasketDetailVM.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\ViewModels\\Shop\\BasketDetailVM.cs",
-              "RelativeToolTip": "FinalProjectApp\\ViewModels\\Shop\\BasketDetailVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:02:53.394Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "FinalProjectApp\\Areas\\Admin\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T15:00:35.839Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
-              "RelativeDocumentMoniker": "FinalProjectApp\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
-              "RelativeToolTip": "FinalProjectApp\\Areas\\Admin\\Views\\Slider\\Edit.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProjectApp\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "FinalProjectApp\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-14T14:58:49.204Z",
+              "WhenOpened": "2025-09-17T16:16:08.619Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "SliderController.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Controllers\\SliderController.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\Areas\\Admin\\Controllers\\SliderController.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Controllers\\SliderController.cs",
-              "RelativeToolTip": "FinalProjectApp\\Areas\\Admin\\Controllers\\SliderController.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAwwGIAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T14:55:15.539Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "BestWorkerController.cs",
-              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Controllers\\BestWorkerController.cs",
-              "RelativeDocumentMoniker": "FinalProjectApp\\Areas\\Admin\\Controllers\\BestWorkerController.cs",
-              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\Areas\\Admin\\Controllers\\BestWorkerController.cs",
-              "RelativeToolTip": "FinalProjectApp\\Areas\\Admin\\Controllers\\BestWorkerController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-14T14:54:16.341Z",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalProjectApp\\Views\\Blog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "FinalProjectApp\\Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T16:15:54.175Z",
               "EditorCaption": ""
             }
           ]

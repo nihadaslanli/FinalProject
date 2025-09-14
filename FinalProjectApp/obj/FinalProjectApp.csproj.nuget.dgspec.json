@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\FinalProjectApp.csproj": {}
+    "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\FinalProjectApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\FinalProjectApp.csproj": {
+    "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\FinalProjectApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\FinalProjectApp.csproj",
+        "projectUniqueName": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\FinalProjectApp.csproj",
         "projectName": "FinalProjectApp",
-        "projectPath": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\FinalProjectApp.csproj",
+        "projectPath": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\FinalProjectApp.csproj",
         "packagesPath": "C:\\Users\\Windows 11\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Windows 11\\Desktop\\TestApp-master\\FinalProjectApp\\obj\\",
+        "outputPath": "C:\\Users\\Windows 11\\Desktop\\FinalApp\\FinalProjectApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

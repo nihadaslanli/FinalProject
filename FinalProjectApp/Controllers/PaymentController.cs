@@ -69,7 +69,7 @@ namespace FinalProjectApp.Controllers
             // Basket-i təmizlə
             HttpContext.Session.Remove("basket");
             ViewBag.Message = "✅ Payment successful!";
-            return View();
+            return RedirectToAction("Index", "Home");
         }
 
         public IActionResult Cancel()

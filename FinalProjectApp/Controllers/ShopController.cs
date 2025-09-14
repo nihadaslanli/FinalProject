@@ -35,8 +35,8 @@ namespace FinalProjectApp.Controllers
             Dictionary<string, string> shopBanner = _settingService.GetSettings();
             int count = await _productService.GetCountAsync();
 
-            if (shopBanner.TryGetValue("ShopBanner", out var banner))
-                ViewBag.ShopBanner = banner;
+            if (shopBanner.TryGetValue("CategoryBanner", out var banner))
+                ViewBag.CategoryBanner = banner;
             else
                 ViewBag.ShopBanner = "default-shop-banner.jpg";
 

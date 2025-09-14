@@ -80,18 +80,18 @@ namespace FinalProjectApp.Controllers
             var createdUser = await _userManager.FindByNameAsync(user.UserName);
 
             // Role yoxdursa yaradılır
-            if (!await _roleManager.RoleExistsAsync(Roles.Member.ToString()))
+            if (!await _roleManager.RoleExistsAsync(Roles.SuperAdmin.ToString()))
             {
-                await _roleManager.CreateAsync(new IdentityRole(Roles.Member.ToString()));
+                await _roleManager.CreateAsync(new IdentityRole(Roles.SuperAdmin.ToString()));
             }
 
-            await _userManager.AddToRoleAsync(createdUser, Roles.Member.ToString());
+            await _userManager.AddToRoleAsync(createdUser, Roles.SuperAdmin.ToString());
 
             // Email confirmation
             string token = await _userManager.GenerateEmailConfirmationTokenAsync(user);
             var url = Url.Action(nameof(ConfirmEmail), "Account", new { userId = user.Id, token }, Request.Scheme, Request.Host.ToString());
 
-            string subject = "Welcome to KarmaWatch";
+            string subject = "Welcome to AromaLux";
             string emailHtml = System.IO.File.ReadAllText("wwwroot/templates/register-confirm.html");
             emailHtml = emailHtml.Replace("{{link}}", url).Replace("{{fullName}}", user.FullName);
 
@@ -246,5 +246,132 @@ namespace FinalProjectApp.Controllers
             return RedirectToAction(nameof(Login));
         }
         #endregion
+
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Logout(string userId)
+        {
+            await _signInManager.SignOutAsync();
+
+            List<WishlistVM> wishlist = _wishlistService.GetDatasFromCoockies();
+            Wishlist dbWishlist = await _wishlistService.GetByUserIdAsync(userId);
+
+            List<BasketVM> basket = _basketService.GetDatasFromCoockies();
+            Basket dbBasket = await _basketService.GetByUserIdAsync(userId);
+
+            if (basket.Count != 0)
+            {
+                if (dbBasket == null)
+                {
+                    dbBasket = new()
+                    {
+                        AppUserId = userId,
+                        BasketProducts = new List<BasketProduct>()
+                    };
+
+                    foreach (var item in basket)
+                    {
+                        dbBasket.BasketProducts.Add(new BasketProduct()
+                        {
+                            ProductId = item.Id,
+                            BasketId = dbBasket.Id,
+                            Count = item.Count
+                        });
+                    }
+                    await _context.Baskets.AddAsync(dbBasket);
+                    await _context.SaveChangesAsync();
+
+                }
+                else
+                {
+                    List<BasketProduct> basketProducts = new();
+
+                    foreach (var item in basket)
+                    {
+                        basketProducts.Add(new BasketProduct()
+                        {
+                            ProductId = item.Id,
+                            BasketId = dbBasket.Id,
+                            Count = item.Count
+                        });
+                    }
+
+                    dbBasket.BasketProducts = basketProducts;
+                    _context.SaveChanges();
+                }
+
+                Response.Cookies.Delete("basket");
+            }
+            else
+            {
+                if (dbBasket is not null)
+                {
+                    _context.Baskets.Remove(dbBasket);
+                    _context.SaveChanges();
+                }
+
+            }
+
+
+
+            if (wishlist.Count != 0)
+            {
+                if (dbWishlist == null)
+                {
+                    dbWishlist = new()
+                    {
+                        AppUserId = userId,
+                        WishlistProducts = new List<WishlistProduct>()
+
+                    };
+
+                    foreach (var item in wishlist)
+                    {
+                        dbWishlist.WishlistProducts.Add(new WishlistProduct()
+                        {
+                            ProductId = item.Id,
+                            WishlistId = dbWishlist.Id
+                        });
+
+                    }
+
+                    await _context.Wishlists.AddAsync(dbWishlist);
+                    await _context.SaveChangesAsync();
+                }
+                else
+                {
+                    List<WishlistProduct> wishlistProducts = new();
+
+                    foreach (var item in wishlist)
+                    {
+                        wishlistProducts.Add(new WishlistProduct()
+                        {
+                            ProductId = item.Id,
+                            WishlistId = dbWishlist.Id
+                        });
+                    }
+
+                    dbWishlist.WishlistProducts = wishlistProducts;
+
+                    _context.SaveChanges();
+
+                }
+
+                Response.Cookies.Delete("wishlist");
+            }
+            else
+            {
+                if (dbWishlist is not null)
+                {
+                    _context.Wishlists.Remove(dbWishlist);
+                    _context.SaveChanges();
+                }
+
+            }
+
+            return RedirectToAction("Index", "Home");
+        }
+
     }
 }
